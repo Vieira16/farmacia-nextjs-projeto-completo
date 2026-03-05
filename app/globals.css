@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body{
+background: linear-gradient(135deg,#020b3a,#000a4a,#001d7a);
+color:white;
+font-family: Arial, Helvetica, sans-serif;
+}
